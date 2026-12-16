@@ -1,36 +1,181 @@
 {
+  "version": 2,
   "recommendations": [
     {
+      "title": "CheckPod - Der Podcast mit Checker Tobi",
       "url": "https://feeds.br.de/checkpod-der-podcast-mit-checker-tobi/feed.xml",
-      "age": "6+"
+      "image": "https://img.br.de/89edc250-d1d0-4f36-afca-5f20653e5b0d.jpeg?fm=jpg",
+      "age": "6+",
+      "category": "Wissen",
+      "summary": "Tobi geht Alltagsfragen auf den Grund und fragt bei Fachleuten nach."
     },
     {
-      "url": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-die-sendung-mit-der-maus/audio-die-sendung-mit-der-maus-100.podcast",
-      "age": "5+"
+      "title": "Die Maus zum Hören",
+      "url": "https://kinder.wdr.de/radio/diemaus/audio/diemaus-60/diemaus-60-106.podcast",
+      "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/mausradio-sendereihenbild-podcast-1-100~_v-Podcast.jpg",
+      "age": "5+",
+      "category": "Unterhaltung",
+      "summary": "Lachgeschichten, Sachgeschichten und Musik mit der Maus."
     },
     {
-      "url": "https://feeds.br.de/lachlabor-lustiges-wissen-fuer-kinder-zum-mitraetseln/feed.xml",
-      "age": "6+"
+      "title": "Lachlabor - Lustiges Wissen für Kinder zum Miträtseln",
+      "url": "https://feeds.br.de/lachlabor/feed.xml",
+      "image": "https://img.br.de/8605121f-7504-40cc-b072-7f66235cc8a6.jpeg?fm=jpg",
+      "age": "6+",
+      "category": "Rätsel",
+      "summary": "Mit Experimenten und verrückten Fragen zum Mitraten."
     },
     {
+      "title": "Betthupferl - Gute-Nacht-Geschichten für Kinder",
       "url": "https://feeds.br.de/betthupferl/feed.xml",
-      "age": "4+"
+      "image": "https://img.br.de/8319a82c-c612-48e9-99c2-c1937101dfa7.jpeg?fm=jpg",
+      "age": "4+",
+      "category": "Einschlafen",
+      "summary": "Kurze Geschichten zum Kuscheln und Einschlafen."
     },
     {
-      "url": "https://feeds.br.de/do-re-mikro-klassik-fuer-kinder/feed.xml",
-      "age": "7+"
+      "title": "Das Geheimnis – Musikalische Rätsel und Krimis zum Mitraten",
+      "url": "https://feeds.br.de/do-re-mikro-die-musiksendung-fuer-kinder/feed.xml",
+      "image": "https://img.br.de/6e7c02c4-4627-4431-a31f-1c325b104503.jpeg?fm=jpg",
+      "age": "7+",
+      "category": "Musik",
+      "summary": "Musikalische Rätsel und Kriminalgeschichten für schlaue Ohren."
     },
     {
-      "url": "https://feeds.br.de/klaro-kindernachrichten/feed.xml",
-      "age": "8+"
+      "title": "Kindernachrichten",
+      "url": "https://www.ndr.de/podcast/podcast4096.xml",
+      "image": "https://images.ndr.de/image/75c996a1-00c4-4a9e-a113-b1b76e514ee3/AAABoUqWXkg/AAABnSStX0g/1x1-big/mediathekbild296.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+      "age": "8+",
+      "category": "Nachrichten",
+      "summary": "Der NDR erklärt Kindern, was in der Welt passiert."
     },
     {
+      "title": "Anna und die wilden Tiere",
       "url": "https://feeds.br.de/anna-und-die-wilden-tiere/feed.xml",
-      "age": "7+"
+      "image": "https://img.br.de/73b3ad74-ca92-4e47-944c-c74492927d83.jpeg?fm=jpg",
+      "age": "7+",
+      "category": "Tiere",
+      "summary": "Anna stellt Tiere vor und erkundet ihre Lebensräume."
     },
     {
-      "url": "https://www.ohrenbaer.de/podcast/podcast_feed.xml/feed=podcast.xml",
-      "age": "4+"
+      "title": "Ohrenbär Podcast",
+      "url": "https://www.ohrenbaer.de/podcast/podcast.feed.podcast.xml",
+      "image": "https://www.rbb-online.de/content/dam/rbb/ohr/bilder/2026/ARD_Ohrenbaer_PodcastCover_16_9.png.png/rendition=1400x1400.png/size=1400x1400.png",
+      "age": "4+",
+      "category": "Geschichten",
+      "summary": "Vorgelesene Geschichten zum Zuhören und Weiterträumen."
+    },
+    {
+      "title": "Kakadu – Der Kinderpodcast",
+      "url": "https://www.kakadu.de/kakadu-104.xml",
+      "image": "https://bilder.deutschlandfunk.de/FI/LE/_8/69/FILE_869f7ed9b25625bceb9bfe2d15fe6f96/kakadu-podcast-100-1920x1920.jpg",
+      "age": "6+",
+      "category": "Wissen",
+      "summary": "Kinder stellen Fragen zu Natur, Gesellschaft und Alltag."
+    },
+    {
+      "title": "Kakadu – Das Kinderhörspiel",
+      "url": "https://www.kakadu.de/kinderhoerspiel-118.xml",
+      "image": "https://bilder.deutschlandfunk.de/FI/LE/_9/ac/FILE_9ac926df16c242d33aa4876fd8be2676/kakadu-kinderhoerspiel-104-1920x1920.jpg",
+      "age": "7+",
+      "category": "Geschichten",
+      "summary": "Hörspiele mit Abenteuern, Fantasie und kniffligen Situationen."
+    },
+    {
+      "title": "Gute Nacht mit der Maus",
+      "url": "https://kinder.wdr.de/radio/diemaus/audio/gute-nacht-mit-der-maus/diemaus-gute-nacht-104.podcast",
+      "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/maus_gute-nacht-sendereihenbild_podcast-1-100~_v-Podcast.jpg",
+      "age": "4+",
+      "category": "Einschlafen",
+      "summary": "Mit der Maus und einer Geschichte den Tag ausklingen lassen."
+    },
+    {
+      "title": "MausNachrichten",
+      "url": "https://kinder.wdr.de/radio/diemaus/audio/maus-zoom/maus-zoom-106.podcast",
+      "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/maus-nachrichten-neu-100~_v-Podcast.jpg",
+      "age": "8+",
+      "category": "Nachrichten",
+      "summary": "Die Maus erklärt aktuelle Ereignisse und ihre Hintergründe."
+    },
+    {
+      "title": "Hörspiele, Geschichten und Märchen für Kinder | Mikado",
+      "url": "https://www.ndr.de/nachrichten/info/podcast4670.xml",
+      "image": "https://images.ndr.de/image/21a8d989-a79f-41d2-8d98-cee993b5c2aa/AAABlPOlDAU/AAABnSStX0g/1x1-big/podcast5570.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+      "age": "7+",
+      "category": "Geschichten",
+      "summary": "Märchen und längere Hörabenteuer für gemeinsame Hörzeit."
+    },
+    {
+      "title": "Mikado - der Kinder-Podcast",
+      "url": "https://www.ndr.de/nachrichten/info/podcast4223.xml",
+      "image": "https://images.ndr.de/image/495bcd26-078c-4cd0-85d2-c91183b3a41e/AAABlPQEqos/AAABnSStX0g/1x1-big/podcast5374.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+      "age": "7+",
+      "category": "Wissen",
+      "summary": "Kinder und Reporter erkunden spannende Alltagsthemen."
+    },
+    {
+      "title": "Bücherwurm - Buchtipps für Kinder",
+      "url": "https://www.ndr.de/podcast6022.xml",
+      "image": "https://images.ndr.de/image/d10ef2f3-49ae-4e28-b774-0ac46244ba6f/AAABltK0hlc/AAABnSStX0g/1x1-big/podcastbild858.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+      "age": "7+",
+      "category": "Bücher",
+      "summary": "Lesetipps für alle, die ihre nächste Geschichte suchen."
+    },
+    {
+      "title": "Figarinos Fahrradladen - Der MDR Tweens Hörspiel-Podcast für Kinder",
+      "url": "https://www.mdr.de/tweens/podcast/figarino/fahrradladen-mdr-100.xml",
+      "image": "https://images.mdr.de/image/5d730011-6184-4962-bfe8-d09089d1ebc9/AAABoVRhJqE/AAABnSStX0g/1x1-big/figarino-fahrradladen-podcast-mdr-100.jpg?overlay=77061ae9-fcc1-47c7-a934-8fc60c5f2977&overlayModificationDate=AAABl3iUe8k&width=3000",
+      "age": "6+",
+      "category": "Geschichten",
+      "summary": "Im Fahrradladen von Figarino und Kater Long John ist immer etwas los."
+    },
+    {
+      "title": "Clever nachgefragt! Der Kinder-Uni Podcast",
+      "url": "https://clever-nachgefragt.podigee.io/feed/mp3",
+      "image": "https://images.podigee-cdn.net/0x,sc9kUzVEjv3Cs2MGF341iOPzTj7EPaFgFC4tHWeJiGSs=/https://main.podigee-cdn.net/uploads/u70010/a53c3aa2-173f-43bf-83a9-b1638a25fb28.jpg",
+      "age": "8+",
+      "category": "Wissen",
+      "summary": "Forscherinnen und Forscher beantworten Kinderfragen."
+    },
+    {
+      "title": "MiRA SHOW - der Kinderpodcast",
+      "url": "https://podcastb11277.podigee.io/feed/mp3",
+      "image": "https://images.podigee-cdn.net/0x,sl9qdJn2jCNruTkdFN5hTIvZnRDyWNW3skJemW2S5-_g=/https://main.podigee-cdn.net/uploads/u52372/0685d99e-a55f-47d4-aa0d-bb48563ccf05.jpg",
+      "age": "6+",
+      "category": "Unterhaltung",
+      "summary": "MiRA spricht über Gefühle, Freundschaft und das Zusammenleben."
+    },
+    {
+      "title": "WAS IST WAS - Der Podcast",
+      "url": "https://feeds.megaphone.fm/KBBF5520541713",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/4c42a5fe-dc47-11ed-88e0-9b2bf663b399/image/bcdeba378a58c43a96d38d115133b466.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "age": "8+",
+      "category": "Wissen",
+      "summary": "Eine Entdeckungsreise durch Technik, Geschichte und Natur."
+    },
+    {
+      "title": "GEOlino Spezial – Der Wissenspodcast für junge Entdeckerinnen und Entdecker",
+      "url": "https://cdn.audiorella.com/podcasts/1688-geolino-spezial-der-wissenspodcast-fur-junge-entdeckerinnen-und-entdecker/feed.rss",
+      "image": "https://cdn.audiorella.com/podcasts/1688-geolino-spezial-der-wissenspodcast-fur-junge-entdeckerinnen-und-entdecker/1688_cover.jpg?v=2",
+      "age": "8+",
+      "category": "Wissen",
+      "summary": "Reportagen und Wissen über die Erde, Tiere und Menschen."
+    },
+    {
+      "title": "hr2 Auf ins Abenteuer - Geschichten für Kinder",
+      "url": "https://podcast.hr.de/hr2_erzaehlpodcast_kinder/podcast.xml",
+      "image": "https://static.hr.de/radio/podcast_bilder/hr2/hr2-Erzaehl-Kinder-Abenteuer_1_1.jpg",
+      "age": "6+",
+      "category": "Geschichten",
+      "summary": "Erzählte Abenteuer aus dem hr2-Archiv."
+    },
+    {
+      "title": "Die Mumins - Hörspiel-Serie nach dem Kinderbuch-Klassiker | WDR",
+      "url": "https://www1.wdr.de/mediathek/audio/wdr/mumins/mumins-hoerspiel-100.podcast",
+      "image": "https://www1.wdr.de/mediathek/audio/sendereihen-bilder/mumins-podcastcover-100~_v-Podcast.jpg",
+      "age": "6+",
+      "category": "Geschichten",
+      "summary": "Eine Hörspielreise ins Mumintal mit der Muminfamilie."
     }
   ]
 }
