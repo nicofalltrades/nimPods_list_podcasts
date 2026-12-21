@@ -176,6 +176,86 @@
       "age": "6+",
       "category": "Geschichten",
       "summary": "Eine Hörspielreise ins Mumintal mit der Muminfamilie."
+    },
+    {
+      "title": "logo! – ZDF-Kindernachrichten zum Hören",
+      "url": "https://www.zdf.de/rss/podcast/audio/zdf/kinder/logo",
+      "image": "https://module.zdf.de/podcasts/logo_podcast_1400.jpg",
+      "age": "8+",
+      "category": "Nachrichten",
+      "summary": "Das ZDF erklärt aktuelle Nachrichten aus Deutschland und der Welt und beantwortet Fragen zum Tagesgeschehen."
+    },
+    {
+      "title": "YouWiPod: Jugend, Wirtschaft, Podcast",
+      "url": "https://youwipod.de/feed/podcast/",
+      "image": "https://youwipod.de/wp-content/uploads/logo_youwipod.jpg",
+      "age": "12+",
+      "category": "Berufe",
+      "summary": "Jugendliche besuchen Betriebe und fragen Menschen aus verschiedenen Berufen, wie ihr Arbeitsalltag aussieht."
+    },
+    {
+      "title": "Alle gegen Nico - Zockt um die Quizkrone!",
+      "url": "https://feeds.br.de/alle-gegen-nico-zockt-um-die-quizkrone/feed.xml",
+      "image": "https://img.br.de/d3118196-d8c7-4c23-bb26-6cf45baa5c66.jpeg?fm=jpg&w=1800",
+      "age": "6+",
+      "category": "Rätsel",
+      "summary": "Zwei Kinder treten gegen Quizkönig Nico an. Wer weiß mehr, wer rät besser und wer holt die Krone?"
+    },
+    {
+      "title": "Quatsch & Weisheit: Kinder reden. Über die Welt. Und überhaupt",
+      "url": "https://feeds.br.de/quatsch-weisheit-kinder-reden-ueber-die-welt-und-ueberhaupt/feed.xml",
+      "image": "https://img.br.de/343cc999-3240-4bb1-b8f1-82193dd9396f.jpeg?fm=jpg&w=1800",
+      "age": "7+",
+      "category": "Wissen",
+      "summary": "Kinder sprechen mit Anne und Ursel über Freundschaft, Familie und die großen Fragen des Lebens."
+    },
+    {
+      "title": "Tigerenten Club – Die Hör-Spiel-Show",
+      "url": "https://www.kindernetz.de/~podcast/sendungen/hoerspielshow/podcast-hoerspielshow-100.xml",
+      "image": "https://images.kindernetz.de/image/5f7e33e9-a7d4-4b4e-a9f9-7973b6002f59/AAABoKmYUFo/AAABknAu9es/1x1-L/cover-tigerenten-club-die-hoer-spiel-show-neu-2026-100.png",
+      "age": "6+",
+      "category": "Rätsel",
+      "summary": "Johannes Zenglein lädt zwei Kinder zu Spielen rund um ein Thema ein. Wer zu Hause zuhört, kann mitraten."
+    },
+    {
+      "title": "Ordentlich Durcheinander – der Familienpodcast von Deine Freunde",
+      "url": "https://ordentlich-durcheinander.podigee.io/feed/mp3",
+      "image": "https://images.podigee-cdn.net/0x,sxj-fVIqghbeMrz6BAeSW47HvTuP8-wF39eltXRH6DUk=/https://main.podigee-cdn.net/uploads/u59832/fafd8956-59bb-40a1-b071-17b7180d1305.jpg",
+      "age": "6+",
+      "category": "Unterhaltung",
+      "summary": "Die Band Deine Freunde hört sich Sprachnachrichten von Kindern an und erzählt vom ganz normalen Chaos in der Familie."
+    },
+    {
+      "title": "Wilma Wochenwurm - (Lern-) Geschichten für Kinder",
+      "url": "https://opmhmd.podcaster.de/wilmawochenwurm.rss",
+      "image": "https://files.pdcstrcdn.de/a/opmhmd/i/979822/f/Wilma_Wochenwurm_Podcast.jpg",
+      "age": "4+",
+      "category": "Geschichten",
+      "summary": "Wilma Wochenwurm erzählt Geschichten zum Mitdenken und Lernen für Kinder in Kita und Grundschule."
+    },
+    {
+      "title": "Pumuckl - Der Hörspiel-Klassiker",
+      "url": "https://feeds.br.de/pumuckl/feed.xml",
+      "image": "https://img.br.de/e9ae87d5-1153-4fb6-a20e-91076325cf26.jpeg?fm=jpg&w=1800",
+      "age": "5+",
+      "category": "Geschichten",
+      "summary": "Ein unsichtbarer Kobold wirbelt die Werkstatt von Meister Eder durcheinander. Originalhörspiele aus dem Archiv des Bayerischen Rundfunks."
+    },
+    {
+      "title": "Mikado macht schlau - NDR Info Kinderradio",
+      "url": "https://www.ndr.de/nachrichten/info/sendungen/mikado/podcast4472.xml",
+      "image": "https://images.ndr.de/image/579c308e-2512-4b29-9b76-96f0a675a319/AAABlPOkbOo/AAABnSStX0g/1x1-big/podcast5362.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
+      "age": "7+",
+      "category": "Wissen",
+      "summary": "Warum prickelt Brause und woher kommt Muskelkater? Das NDR-Kinderradio geht Kinderfragen im Mikado-Archiv auf den Grund."
+    },
+    {
+      "title": "Kleine Fragen – der Kinder- und Familienpodcast",
+      "url": "https://kleinefragen.podigee.io/feed/mp3",
+      "image": "https://images.podigee-cdn.net/0x,sDCeZ7lN7I9MFwNCWPSaFSD_J6dEtmi-C850o9LaD6I8=/https://main.podigee-cdn.net/uploads/u16958/b61affb0-e949-4647-a091-de17089d5b6a.jpg",
+      "age": "7+",
+      "category": "Unterhaltung",
+      "summary": "Kinder übernehmen das Mikrofon und fragen prominente Gäste, was sie schon immer über sie wissen wollten."
     }
   ]
 }
